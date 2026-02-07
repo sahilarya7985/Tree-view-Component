@@ -1,0 +1,205 @@
+.tree-node-wrapper {
+  margin: 0;
+  padding: 0;
+  transition: all 0.15s ease;
+}
+
+.tree-node-wrapper.drag-over {
+  background-color: #e3f2fd;
+  border-left: 3px solid #1976d2;
+  border-radius: 4px;
+  padding-left: 5px;
+}
+
+.tree-node {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 0;
+  transition: background-color 0.15s ease;
+  user-select: none;
+}
+
+.tree-node-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 4px;
+  transition: background-color 0.15s ease;
+  cursor: default;
+}
+
+.tree-node:hover .tree-node-content {
+  background-color: #f5f5f5;
+}
+
+.toggle-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 4px;
+  min-width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  color: #555;
+}
+
+.toggle-btn:hover:not(:disabled) {
+  background-color: #e0e0e0;
+}
+
+.toggle-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.toggle-btn-placeholder {
+  min-width: 24px;
+  display: inline-block;
+}
+
+.node-label-wrapper {
+  flex: 1;
+  min-width: 0;
+}
+
+.node-label {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 4px 8px;
+  border-radius: 3px;
+  user-select: none;
+  cursor: default;
+  font-weight: 500;
+  color: #333;
+  transition: all 0.2s ease;
+}
+
+.node-label:hover {
+  background-color: #f0f0f0;
+}
+
+.edit-input {
+  flex: 1;
+  padding: 4px 8px;
+  border: 2px solid #1976d2;
+  border-radius: 3px;
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 500;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.edit-input:focus {
+  border-color: #1565c0;
+  box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.1);
+}
+
+.node-actions {
+  display: flex;
+  gap: 4px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.tree-node:hover .node-actions {
+  opacity: 1;
+}
+
+.action-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 3px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 28px;
+}
+
+.action-btn:hover {
+  background-color: #e0e0e0;
+  transform: scale(1.1);
+}
+
+.edit-btn:hover {
+  background-color: #fff3cd;
+}
+
+.add-btn:hover {
+  background-color: #d4edda;
+}
+
+.delete-btn:hover {
+  background-color: #f8d7da;
+}
+
+.add-node-input {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  padding: 8px 8px;
+  margin-top: 4px;
+  background-color: #f9f9f9;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+}
+
+.add-node-input input {
+  flex: 1;
+  padding: 6px 8px;
+  border: 1px solid #d0d0d0;
+  border-radius: 3px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.add-node-input input:focus {
+  border-color: #1976d2;
+  box-shadow: 0 0 0 2px rgba(25, 118, 210, 0.1);
+}
+
+.confirm-btn,
+.cancel-btn {
+  background: none;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 3px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  min-width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.confirm-btn:hover {
+  background-color: #d4edda;
+  border-color: #28a745;
+}
+
+.cancel-btn:hover {
+  background-color: #f8d7da;
+  border-color: #dc3545;
+}
+
+.tree-children {
+  margin: 0;
+  padding: 0;
+}
